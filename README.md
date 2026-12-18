@@ -1,16 +1,18 @@
-## Hi there 👋
+# k4spar-v3j
 
-<!--
-**k4spar-v3j/k4spar-v3j** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hey, I'm Kasparas, a tech enthusiast from Vilnius, Lithuania.
 
-Here are some ideas to get you started:
+I'm interested in programming, cybersecurity, digital art and urban photography. In my free time, I enjoy exploring the city, experimenting with graphic design and working on small personal projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+
+- Cybersecurity and Linux
+- Programming and web development
+- Street art and graffiti
+- Urban photography
+
+I use this GitHub account to share my personal projects, experiments and ideas.
+
+**Username:** k4spar-v3j
+
+**Location:** Vilnius, Lithuania
