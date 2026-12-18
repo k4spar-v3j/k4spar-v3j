@@ -1,6 +1,6 @@
 # k4spar-v3j
 
-Hey, I'm Kasparas, a tech enthusiast from Vilnius, Lithuania.
+Hey, I'm a tech enthusiast from Vilnius, Lithuania.
 
 I'm interested in programming, cybersecurity, digital art and urban photography. In my free time, I enjoy exploring the city, experimenting with graphic design and working on small personal projects.
 
